@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Decor by Itzel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fff8fb;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#000,#2b2b2b);
+padding:50px 20px;
+text-align:center;
+color:white;
+}
+
+.logo{
+width:180px;
+border-radius:50%;
+margin-bottom:20px;
+box-shadow:0 5px 20px rgba(255,255,255,.2);
+}
+
+header h1{
+font-size:3rem;
+color:#f7c86d;
+}
+
+header p{
+color:#ffd6e7;
+margin-top:10px;
+}
+
+nav{
+background:#fff;
+padding:15px;
+display:flex;
+justify-content:center;
+gap:30px;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav a{
+text-decoration:none;
+color:#e56aa6;
+font-weight:bold;
+}
+
+section{
+padding:70px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+color:#d76c9f;
+font-size:2.2rem;
+}
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#d76c9f;
+margin-bottom:10px;
+}
+
+.banner{
+text-align:center;
+max-width:800px;
+margin:auto;
+font-size:18px;
+}
+
+.contacto{
+background:#ffe7f2;
+border-radius:20px;
+padding:50px;
+text-align:center;
+}
+
+.boton{
+display:inline-block;
+margin-top:25px;
+background:#25D366;
+color:white;
+padding:15px 35px;
+border-radius:50px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+text-decoration:none;
+color:white;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="13DAC652-7AB4-4B00-B949-812E156FB79F.png" class="logo" alt="Decor by Itzel">
+
+<h1>Decor by Itzel</h1>
+
+<p>Hacemos de cada celebración un momento mágico e inolvidable.</p>
+
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+
+<h2>Bienvenidos</h2>
+
+<p class="banner">
+En Decor by Itzel transformamos tus ideas en escenarios únicos llenos de elegancia, creatividad y detalles que harán de tu evento una experiencia inolvidable.
+</p>
+
+</section>
+
+<section id="servicios">
+
+<h2>Nuestros Servicios</h2>
+
+<div class="servicios">
+
+<div class="card">
+<h3>🎂 Cumpleaños</h3>
+<p>Decoraciones temáticas y personalizadas para todas las edades.</p>
+</div>
+
+<div class="card">
+<h3>💍 Bodas</h3>
+<p>Ambientes románticos y elegantes para el día más especial.</p>
+</div>
+
+<div class="card">
+<h3>🍼 Baby Shower</h3>
+<p>Decoraciones delicadas para celebrar la llegada del bebé.</p>
+</div>
+
+<div class="card">
+<h3>💖 Reveal Gender</h3>
+<p>Momentos inolvidables para revelar el género con estilo.</p>
+</div>
+
+<div class="card">
+<h3>🍭 Carrito Snack</h3>
+<p>Botanas, dulces y antojitos para consentir a tus invitados.</p>
+</div>
+
+<div class="card">
+<h3>🎈 Personalización de Globos</h3>
+<p>Globos con nombres, frases y diseños exclusivos.</p>
+</div>
+
+<div class="card">
+<h3>🥤 Vasos Personalizados</h3>
+<p>Vasos personalizados ideales para recuerdos y regalos.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<div class="contacto">
+
+<h2>Contáctanos</h2>
+
+<p><strong>WhatsApp:</strong> +52 55 8148 0917</p>
+
+<p>Solicita tu cotización sin compromiso y hagamos realidad el evento de tus sueños.</p>
+
+<a class="boton" href="https://wa.me/525581480917" target="_blank">
+📲 Enviar mensaje por WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/525581480917" target="_blank">
+💬
+</a>
+
+<footer>
+
+<p>© 2026 Decor by Itzel | Decorando momentos inolvidables ✨</p>
+
+</footer>
+
+</body>
+</html>
